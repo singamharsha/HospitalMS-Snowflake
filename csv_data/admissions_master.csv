@@ -1,0 +1,63 @@
+admission_id,patient_id,admission_time,discharge_time,department,ward,bed_no,attending_doctor_id,admission_type,status
+ADM001,P001,2024-01-10 08:00:00,2024-01-15 11:00:00,Cardiology,Ward-A,1,D001,Emergency,Discharged
+ADM002,P002,2024-01-11 09:30:00,2024-01-17 14:00:00,Orthopedics,Ward-B,2,D002,Elective,Discharged
+ADM003,P003,2024-01-12 10:15:00,2024-01-14 09:00:00,Neurology,Ward-C,3,D003,Emergency,Discharged
+ADM004,P004,2024-01-13 06:45:00,2024-01-20 16:30:00,Surgery,Ward-D,4,D004,Elective,Discharged
+ADM005,P005,2024-01-14 11:00:00,,Pediatrics,Ward-E,5,D005,Urgent,Active
+ADM006,P006,2024-01-15 13:30:00,2024-01-18 10:00:00,Oncology,Ward-F,6,D006,Elective,Discharged
+ADM007,P007,2024-01-16 08:00:00,2024-01-16 07:00:00,Gynecology,Ward-G,7,D007,Emergency,Discharged
+ADM008,P008,2024-01-17 14:45:00,2024-01-22 11:30:00,Cardiology,ICU,1,D001,Emergency,Discharged
+ADM009,P009,2024-01-18 07:20:00,2024-01-21 09:45:00,Neurology,Ward-C,8,D003,Elective,Discharged
+ADM010,P010,2024-01-19 09:00:00,2024-01-25 12:00:00,Nephrology,Ward-H,9,D011,Elective,Discharged
+ADM011,P011,2024-01-20 11:30:00,2024-01-23 08:30:00,Gastroenterology,Ward-I,10,D012,Urgent,Discharged
+ADM012,P012,2024-01-21 08:10:00,2024-01-26 15:00:00,Surgery,Ward-D,11,D004,Elective,Discharged
+ADM013,P013,2024-01-22 13:00:00,,Medicine,Ward-J,12,D028,Emergency,Active
+ADM014,P014,2024-01-23 10:45:00,2024-01-28 10:00:00,Psychiatry,Ward-K,13,D014,Elective,Discharged
+ADM015,P015,2024-01-24 08:30:00,2024-01-27 11:00:00,Pulmonology,Ward-L,14,D015,Urgent,Discharged
+ADM016,P016,2024-01-25 07:00:00,2024-01-29 09:30:00,Urology,Ward-M,15,D016,Elective,Discharged
+ADM017,P017,2024-01-26 09:15:00,2024-01-31 12:45:00,Endocrinology,Ward-N,16,D017,Urgent,Discharged
+ADM018,P018,2024-01-27 11:00:00,2024-02-01 14:00:00,Hematology,Ward-O,17,D018,Elective,Discharged
+ADM019,P019,2024-01-28 06:30:00,2024-02-02 09:00:00,Infectious Disease,Isolation,18,D019,Emergency,Discharged
+ADM020,P020,2024-01-29 08:45:00,2024-02-03 11:15:00,Rheumatology,Ward-P,19,D020,Elective,Discharged
+ADM001,P001,2024-01-10 08:00:00,2024-01-15 11:00:00,Cardiology,Ward-A,1,D001,Emergency,Discharged
+ADM021,P021,2024-01-30 10:00:00,2024-02-04 13:00:00,Ophthalmology,Ward-Q,20,D021,Elective,Discharged
+ADM022,P022,2024-01-31 07:30:00,2024-02-05 10:30:00,ENT,Ward-R,21,D022,Urgent,Discharged
+ADM023,P023,2024-02-01 09:00:00,2024-02-06 12:00:00,Orthopedics,Ward-B,2,D002,Emergency,Discharged
+ADM024,P024,2024-02-02 11:45:00,2024-02-07 14:45:00,Dermatology,Ward-S,22,D013,Elective,Discharged
+ADM025,P025,2024-02-03 08:15:00,2024-02-08 09:30:00,Cardiology,Ward-A,3,D001,Urgent,Discharged
+ADM026,P026,2024-02-04 10:30:00,2024-02-09 11:00:00,Neurology,Ward-C,23,D003,Emergency,Discharged
+ADM027,P027,2024-02-05 07:00:00,2024-02-10 10:00:00,Surgery,Ward-D,4,D024,Elective,Discharged
+ADM028,P028,2024-02-06 12:00:00,2024-02-11 13:30:00,Pediatrics,Ward-E,24,D005,Elective,Discharged
+ADM029,P029,2024-02-07 09:30:00,2024-02-12 12:00:00,Oncology,Ward-F,25,D006,Urgent,Discharged
+ADM030,P030,2024-02-08 06:00:00,2024-02-13 09:00:00,Gynecology,Ward-G,26,D007,Emergency,Discharged
+ADM031,P031,2024-02-09 10:15:00,2024-02-14 11:15:00,ICU,ICU,1,D009,Emergency,Discharged
+ADM032,P032,2024-02-10 08:30:00,2024-02-15 12:30:00,Nephrology,Ward-H,27,D011,Elective,Discharged
+ADM033,P033,2024-02-11 11:00:00,2024-02-16 14:00:00,Gastroenterology,Ward-I,28,D012,Urgent,Discharged
+ADM034,P034,2024-02-12 07:45:00,2024-02-17 10:45:00,Surgery,Ward-D,11,D004,Elective,Discharged
+ADM035,P035,2024-02-13 09:00:00,2024-02-18 12:00:00,Pulmonology,Ward-L,29,D015,Emergency,Discharged
+ADM036,P036,2024-02-14 10:30:00,2024-02-19 13:30:00,Urology,Ward-M,30,D016,Elective,Discharged
+ADM037,P037,2024-02-15 08:00:00,2024-02-20 10:00:00,Endocrinology,Ward-N,31,D017,Urgent,Discharged
+ADM038,P038,2024-02-16 12:15:00,2024-02-21 15:15:00,Hematology,Ward-O,32,D018,Elective,Discharged
+ADM039,P039,2024-02-17 09:30:00,2024-02-22 11:30:00,Infectious Disease,Isolation,33,D019,Emergency,Discharged
+ADM040,P040,2024-02-18 07:00:00,2024-02-23 10:00:00,Rheumatology,Ward-P,34,D020,Elective,Discharged
+ADM041,P041,2024-02-19 10:45:00,2024-02-24 13:45:00,Medicine,Ward-J,35,D028,Urgent,Discharged
+ADM042,P042,2024-02-20 08:30:00,2024-02-25 11:30:00,Cardiology,Ward-A,36,D001,Emergency,Discharged
+ADM043,P043,2024-02-21 11:00:00,2024-02-26 14:00:00,Orthopedics,Ward-B,37,D002,Elective,Discharged
+ADM044,P044,2024-02-22 06:45:00,2024-02-27 09:45:00,Neurology,Ward-C,38,D003,Urgent,Discharged
+ADM045,P045,2024-02-23 09:00:00,2024-02-28 12:00:00,Surgery,Ward-D,39,D004,Elective,Discharged
+ADM046,P046,2024-02-24 10:30:00,2024-02-29 13:30:00,Pediatrics,Ward-E,40,D005,Emergency,Discharged
+ADM047,P047,2024-02-25 08:00:00,2024-03-01 11:00:00,Oncology,Ward-F,41,D006,Elective,Discharged
+ADM048,P048,2024-02-26 12:15:00,2024-03-02 15:15:00,Gynecology,Ward-G,42,D007,Urgent,Discharged
+ADM049,P049,2024-02-27 09:30:00,2024-03-03 12:30:00,Nephrology,Ward-H,43,D011,Elective,Discharged
+ADM050,P050,2024-02-28 07:00:00,2024-03-04 10:00:00,ICU,ICU,2,D009,Emergency,Discharged
+ADM005,P005,2024-01-14 11:00:00,,Pediatrics,Ward-E,5,D005,Urgent,Active
+ADM051,P051,2024-03-01 08:30:00,2024-03-06 11:30:00,Cardiology,Ward-A,4,D001,Elective,Discharged
+ADM052,P052,2024-03-02 10:00:00,2024-03-07 13:00:00,Surgery,Ward-D,44,D027,Urgent,Discharged
+ADM053,PXXX,2024-03-03 11:30:00,2024-03-08 14:30:00,Dermatology,Ward-S,45,D013,Elective,Discharged
+ADM054,P054,2024-03-04 09:00:00,2024-03-09 12:00:00,ENT,Ward-R,46,D022,Elective,Discharged
+ADM055,P055,2024-03-05 07:30:00,2024-03-10 10:30:00,Pulmonology,Ward-L,47,DXXX,Emergency,Discharged
+ADM056,P056,2024-03-06 10:00:00,2024-03-11 13:00:00,Urology,Ward-M,48,D016,Elective,Discharged
+ADM057,P057,2024-03-07 08:30:00,2024-03-12 11:30:00,Endocrinology,Ward-N,49,D017,Urgent,Discharged
+ADM058,P058,2024-03-08 12:00:00,2024-03-13 15:00:00,Hematology,Ward-O,50,D018,Elective,Discharged
+ADM059,P059,2024-03-09 09:30:00,2024-03-14 12:30:00,Medicine,Ward-J,51,D028,Emergency,Discharged
+ADM060,P060,2024-03-10 07:00:00,2024-03-15 10:00:00,Rheumatology,Ward-P,52,D020,Elective,Discharged

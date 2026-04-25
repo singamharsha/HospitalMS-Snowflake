@@ -1,0 +1,38 @@
+doctor_id,name,specialization,join_date,phone,email,qualification,department,status
+D001,Dr. Amelia Hart,Cardiology,2010-06-01,555-2001,amelia.hart@hospital.com,MD PhD,Cardiology,Active
+D002,Dr. Benjamin Fox,Orthopedics,2012-03-15,555-2002,benjamin.fox@hospital.com,MS Ortho,Orthopedics,Active
+D003,Dr. Clara Simmons,Neurology,2008-11-20,555-2003,clara.simmons@hospital.com,DM Neuro,Neurology,Active
+D004,Dr. Daniel Price,General Surgery,2015-07-01,,daniel.price@hospital.com,MS Surgery,Surgery,Active
+D005,Dr. Elena Grant,Pediatrics,2017-02-14,555-2005,elena.grant@hospital.com,MD DCH,Pediatrics,Active
+D006,Dr. Felix Stone,Oncology,2011-09-28,555-2006,felix.stone@hospital.com,MD DM,Oncology,Active
+D007,Dr. Gina Roman,Gynecology,2013-05-10,555-2007,,MS OBG,Gynecology,Active
+D008,Dr. Harry Wade,Radiology,2009-12-01,555-2008,harry.wade@hospital.com,MD Radio,Radiology,Inactive
+D009,Dr. Isla Cross,Anesthesiology,2014-04-22,555-2009,isla.cross@hospital.com,MD DA,Anesthesiology,Active
+D010,Dr. James Lane,Emergency Medicine,2016-08-05,555-2010,james.lane@hospital.com,MD,Emergency,Active
+D011,Dr. Karen May,Nephrology,2007-01-17,555-2011,karen.may@hospital.com,DM Nephro,Nephrology,Active
+D012,Dr. Leo Nash,Gastroenterology,2018-10-30,555-2012,leo.nash@hospital.com,DM Gastro,Gastroenterology,Active
+D013,Dr. Mia Cole,Dermatology,2020-03-09,,mia.cole@hospital.com,MD DVD,Dermatology,Active
+D014,Dr. Nathan Park,Psychiatry,2011-06-23,555-2014,nathan.park@hospital.com,MD DPM,Psychiatry,Active
+D015,Dr. Olivia Dean,Pulmonology,2013-09-14,555-2015,olivia.dean@hospital.com,DM Pulmo,Pulmonology,Active
+D016,Dr. Peter Burns,Urology,2019-02-28,555-2016,peter.burns@hospital.com,MS Uro,Urology,Active
+D017,Dr. Quinn Sharp,Endocrinology,2010-11-05,555-2017,quinn.sharp@hospital.com,DM Endo,Endocrinology,Inactive
+D018,Dr. Rachel Knox,Hematology,2014-07-19,555-2018,rachel.knox@hospital.com,DM Hematology,Hematology,Active
+D019,Dr. Sam Wells,Infectious Disease,2016-01-08,555-2019,sam.wells@hospital.com,MD ID,Infectious Disease,Active
+D020,Dr. Tara Flynn,Rheumatology,2012-05-25,555-2020,tara.flynn@hospital.com,MD,Rheumatology,Active
+D001,Dr. Amelia Hart,Cardiology,2010-06-01,555-2001,amelia.hart@hospital.com,MD PhD,Cardiology,Active
+D021,Dr. Uma Blake,Ophthalmology,2009-08-13,555-2021,uma.blake@hospital.com,MS Ophth,Ophthalmology,Active
+D022,Dr. Victor Hayes,ENT,2015-12-02,555-2022,victor.hayes@hospital.com,MS ENT,ENT,Active
+D023,Dr. Wendy Rose,Orthodontics,2017-04-17,555-2023,,MDS Ortho,Dental,Active
+D024,Dr. Xavier Long,Vascular Surgery,2008-06-29,555-2024,xavier.long@hospital.com,MS Vasc,Surgery,Active
+D025,Dr. Yara Dunn,Traumatology,2021-09-11,555-2025,yara.dunn@hospital.com,MS Trauma,Orthopedics,Active
+D026,Dr. Zane Boyd,Cardiothoracic,2010-03-15,555-2026,zane.boyd@hospital.com,MCh CT,Cardiology,Inactive
+D027,Dr. Anna Ray,Plastic Surgery,2013-07-04,555-2027,anna.ray@hospital.com,MCh Plastics,Surgery,Active
+D028,Dr. Brad Ellis,Geriatrics,2011-11-21,555-2028,brad.ellis@hospital.com,MD Geri,Medicine,Active
+D029,Dr. Carla Fox,Sports Medicine,2018-02-08,,carla.fox@hospital.com,MD DPT,Orthopedics,Active
+D030,Dr. Dean Webb,Nuclear Medicine,2014-10-25,555-2030,dean.webb@hospital.com,MD DRM,Radiology,Active
+D002,Dr. Benjamin Fox,Orthopedics,2012-03-15,555-2002,benjamin.fox@hospital.com,MS Ortho,Orthopedics,Active
+D031,Dr. Evan Snow,Transplant Surgery,2007-05-12,555-2031,evan.snow@hospital.com,MCh Transplant,Surgery,Active
+D032,Dr. Fiona Cole,Neonatology,2016-12-29,555-2032,fiona.cole@hospital.com,MD,Pediatrics,Active
+D033,Dr. Greg Hunt,Hepatology,2019-08-16,555-2033,greg.hunt@hospital.com,DM Hepato,Gastroenterology,Active
+D034,Dr. Hazel Finn,Spinal Surgery,2020-11-03,555-2034,hazel.finn@hospital.com,MCh Spine,Orthopedics,Active
+D035,Dr. Ivan Wood,Palliative Care,2012-04-20,555-2035,ivan.wood@hospital.com,MD,Medicine,Active

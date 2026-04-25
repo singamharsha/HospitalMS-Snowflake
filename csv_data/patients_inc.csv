@@ -1,0 +1,11 @@
+patient_id,name,dob,gender,email,phone,address,city,state,insurance_id,registration_date
+P055,Clara Bailey,2001-07-23,F,clara.bailey@email.com,555-1055,789 Magnolia Ave,Naperville,IL,INS-10055,2024-07-07
+P060,Hank Howard,1969-12-18,M,hank.howard@email.com,555-1060,345 Olive Pl,Bloomington,IL,INS-10060,2024-12-31
+P061,Iris Palmer,1990-03-25,F,iris.palmer@email.com,555-1061,678 Fir Rd,Springfield,IL,INS-10061,2025-01-15
+P062,Joel Stone,1984-09-12,M,joel.stone@email.com,555-1062,901 Spruce Ave,Chicago,IL,,2025-02-03
+P063,Kara Watts,1999-06-29,F,,555-1063,234 Cedar Blvd,Rockford,IL,INS-10063,2025-03-18
+P064,Lance Foster,1955-01-16,M,lance.foster@email.com,555-1064,567 Maple Dr,Peoria,IL,INS-10064,2025-04-07
+P065,Mia Brooks,1988-07-03,F,mia.brooks@email.com,555-1065,890 Elm Way,Aurora,IL,INS-10065,2025-05-22
+P055,Clara Bailey,2001-07-23,F,clara.bailey@email.com,555-1055,789 Magnolia Ave,Naperville,IL,INS-10055,2024-07-07
+P066,Ned Hayes,1975-11-20,M,ned.hayes@email.com,555-1066,123 Birch Ct,Joliet,IL,,2025-06-10
+P067,Oona Griffin,1993-04-07,F,oona.griffin@email.com,555-1067,456 Walnut Pl,Naperville,IL,INS-10067,2025-07-25

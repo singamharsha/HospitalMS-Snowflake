@@ -1,0 +1,8 @@
+doctor_id,name,specialization,join_date,phone,email,qualification,department,status
+D035,Dr. Ivan Wood,Palliative Care,2012-04-20,555-2035,ivan.wood@hospital.com,MD,Medicine,Active
+D036,Dr. Joy Mills,Intensive Care,2022-01-14,555-2036,joy.mills@hospital.com,MD IDCCM,ICU,Active
+D037,Dr. Kyle Reid,Microbiology,2023-03-29,,kyle.reid@hospital.com,MD Micro,Pathology,Active
+D038,Dr. Laura Mann,Cardiac Surgery,2021-07-07,555-2038,laura.mann@hospital.com,MCh Cardiac,Cardiology,Active
+D004,Dr. Daniel Price,General Surgery,2015-07-01,555-2004,daniel.price@hospital.com,MS Surgery,Surgery,Active
+D039,Dr. Mark Webb,Pain Management,2020-09-22,555-2039,mark.webb@hospital.com,MD Anaes,Anesthesiology,Active
+D040,Dr. Nina Bell,Clinical Genetics,2024-02-10,555-2040,nina.bell@hospital.com,MD Genetics,Genetics,Active

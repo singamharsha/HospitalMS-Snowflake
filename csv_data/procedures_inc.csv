@@ -1,0 +1,7 @@
+procedure_id,admission_id,patient_id,procedure_name,surgeon_id,scheduled_time,start_time,end_time,operating_room,anaesthesia_type,status
+PR050,ADM061,P061,Cardiac Ablation,D001,2025-01-06 09:00:00,2025-01-06 09:10:00,2025-01-06 11:00:00,OT-1,Local,Completed
+PR051,ADM062,P062,Hip Replacement,D002,2025-01-07 08:00:00,2025-01-07 08:05:00,2025-01-07 13:00:00,OT-2,General,Completed
+PR052,ADM063,P063,Nerve Conduction,D003,2025-01-08 10:00:00,,2025-01-08 11:00:00,OT-3,None,Scheduled
+PR053,ADM064,P064,Thyroid Lobectomy,D038,2025-01-09 07:30:00,2025-01-09 07:35:00,2025-01-09 10:00:00,OT-16,General,Completed
+PR001,ADM001,P001,Coronary Angiography,D001,2024-01-11 09:00:00,2024-01-11 09:10:00,2024-01-11 11:00:00,OT-1,Local,Completed
+PR054,ADM065,P065,Appendectomy,D004,2025-01-10 07:00:00,2025-01-10 07:05:00,2025-01-10 09:00:00,OT-4,General,Completed
